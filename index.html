@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
+<title>Mein ToDo</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar"><button class="brand" data-action="home" aria-label="Startseite"><img src="./icon-192.png" alt=""><span>Mein <strong>ToDo</strong></span></button><div class="topactions"><button class="iconbtn" data-action="search" aria-label="Suchen" title="Suchen" data-icon="search"></button><button class="iconbtn" data-action="settings" aria-label="Einstellungen" title="Einstellungen" data-icon="settings"></button></div></header>
+<main id="main"></main>
+<div class="new-wrap"><button id="new-task" class="primary new-btn" data-action="new"><span data-icon="plus"></span> Neue Aufgabe</button></div>
+<nav class="nav" aria-label="Navigation">
+<button data-action="home" data-nav="home"><span data-icon="home"></span>Start</button><button data-action="all" data-nav="all"><span data-icon="list"></span>Alle</button><button data-action="projects" data-nav="projects"><span data-icon="folder"></span>Projekte</button><button data-action="archive" data-nav="archive"><span data-icon="archive"></span>Archiv</button>
+</nav>
+</div>
+<dialog id="dialog"><div id="modal-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="print-area"></div>
+<script src="./app.js" defer></script>
+</body></html>
