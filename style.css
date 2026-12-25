@@ -33,3 +33,9 @@ main[data-view="home"] .stat .label{font-size:11.5px;line-height:1.2;text-align:
 #attachment-feedback:empty{display:none}
 #attachment-feedback .form-hint,#attachment-feedback .help{margin:4px 0}
 #attachment-feedback button{margin-top:6px}
+
+/* Native HTTPS anchors: no scripted pop-up is required. */
+.calendar-actions .calendar-link{width:100%;text-decoration:none;box-sizing:border-box}
+.calendar-actions .calendar-link:focus-visible{outline:3px solid #85a9fc;outline-offset:2px}
+.calendar-actions .calendar-link[aria-disabled="true"]{opacity:.55;cursor:default}
+.calendar-actions .calendar-extra{margin-top:10px}

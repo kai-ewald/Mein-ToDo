@@ -1,4 +1,4 @@
-MEIN TODO – Version 1.2.1
+MEIN TODO – Version 1.2.2
 =====================
 Kostenlose installierbare Web-App (PWA), ohne Anmeldung oder Online-Datenbank.
 Alle Aufgaben, Einstellungen und Anhänge werden ausschließlich lokal auf dem
@@ -26,15 +26,19 @@ WICHTIG
   werden sie beim Öffnen der App automatisch archiviert. Manuelles Archivieren
   ist weiterhin möglich. Wiederkehrende Aufgaben werden beim Archivieren erneut
   angelegt. Der Zähler „Heute erledigt“ zählt nur den jeweiligen Kalendertag.
-- Erinnerungen: Nach dem Speichern der Aufgabe kann ein Termin (Fälligkeit oder
-  Wiedervorlage) mit Uhrzeit und Alarm in einer Kalenderansicht ausgewählt werden.
-  Der direkte Android-Kalenderaufruf ist abhängig vom Browser und Kalender.
-  Alternativ die .ics-Datei teilen bzw. in Downloads speichern und über einen
-  geeigneten Kalenderimport öffnen, oder Termindaten kopieren. Ein Download
-  allein bedeutet nicht, dass der Termin angelegt wurde. Google Kalender ist
-  optional, falls dieser mit Samsung Kalender synchronisiert ist. Den Termin
-  und den Alarm immer im Kalender bestätigen und überprüfen. Die Web-App selbst
-  garantiert keine Benachrichtigung, wenn sie geschlossen ist.
+- Erinnerungen: Nach dem Speichern einer Aufgabe kann ein Termin (Fälligkeit
+  oder Wiedervorlage) mit Uhrzeit und gewünschter Erinnerung ausgewählt werden.
+  „Kalender über Google öffnen“ verwendet einen normalen HTTPS-Terminlink
+  statt eines JavaScript-Popups. An Google werden Titel, Datum, Uhrzeit und
+  ein Hinweis zur gewünschten Erinnerung übergeben; keine privaten Notizen
+  oder Anhänge. Im Google Kalender den Termin und die Erinnerung prüfen,
+  bei Bedarf die Erinnerung einstellen und speichern. Bei eingerichtetem
+  Google-Konto mit Kalendersynchronisierung erscheint der Termin auch im
+  Samsung-Kalender. Unter „Weitere Übertragungswege“ gibt es zusätzlich einen
+  Link ohne neues Fenster, eine Kopierfunktion, .ics-Export und die bisherige
+  experimentelle Android-Direktöffnung. Ein Download allein bedeutet nicht,
+  dass der Termin angelegt wurde. Die Web-App selbst garantiert keine
+  Benachrichtigung, wenn sie geschlossen ist.
 - Teilen von Dateien und Übernahme aus anderen Apps sind abhängig von Browser
   und Betriebssystem. Auf Android wurde ein Web Share Target vorbereitet.
   Als Alternative Text aus der Mail kopieren, Datei anhängen bzw. teilen.
